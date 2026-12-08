@@ -1,0 +1,24 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "levelup-mudah",
+	"main": "src/server/index.js",
+	"compatibility_date": "2026-12-08",
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS",
+		"not_found_handling": "single-page-application"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "levelupsimple-db",
+			"database_id": "926c8e53-7b5c-4bad-a22e-a09968fb87aa"
+		},
+		{
+			"binding": "levelupsimple_db",
+			"database_name": "levelupsimple-db",
+			"database_id": "926c8e53-7b5c-4bad-a22e-a09968fb87aa",
+			"remote": true
+		}
+	]
+}
